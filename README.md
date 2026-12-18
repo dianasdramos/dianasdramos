@@ -12,7 +12,7 @@ I orchestrate and automate the work behind data pipelines, data models and KPI d
 
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![ELT](https://img.shields.io/badge/ELT-5C6BC0?style=for-the-badge)
+![ELT/ETL](https://img.shields.io/badge/ELT-5C6BC0?style=for-the-badge)
 ![Medallion Architecture](https://img.shields.io/badge/Medallion_Architecture-CD7F32?style=for-the-badge)
 ![Dimensional Modeling](https://img.shields.io/badge/Dimensional_Modeling-00897B?style=for-the-badge)
 ![Data Quality](https://img.shields.io/badge/Data_Quality-2E7D32?style=for-the-badge)
