@@ -12,7 +12,6 @@ I orchestrate and automate the work behind data pipelines, data models and KPI d
 
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![ELT](https://img.shields.io/badge/ELT-5C6BC0?style=for-the-badge)
 ![Medallion Architecture](https://img.shields.io/badge/Medallion_Architecture-CD7F32?style=for-the-badge)
 ![Dimensional Modeling](https://img.shields.io/badge/Dimensional_Modeling-00897B?style=for-the-badge)
@@ -43,6 +42,7 @@ I orchestrate and automate the work behind data pipelines, data models and KPI d
 
 **Currently learning** 🌱
 
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Polars](https://img.shields.io/badge/Polars-0075FF?style=for-the-badge&logo=polars&logoColor=white)
