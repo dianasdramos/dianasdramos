@@ -23,6 +23,7 @@ I orchestrate and automate the work behind data pipelines, data models and KPI d
 ![Redwood](https://img.shields.io/badge/Redwood_(SAP)-B71C1C?style=for-the-badge)
 ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge)
 ![RPA](https://img.shields.io/badge/RPA-6A1B9A?style=for-the-badge)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-00897B?style=for-the-badge)
 
 **Databases and sources**
 
