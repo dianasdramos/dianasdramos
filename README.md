@@ -2,8 +2,6 @@
 
 Data Engineering · Workflow Orchestration & Automation
 
-I orchestrate and automate the work behind data pipelines, data models and KPI dashboards.
-
 ---
 
 ## Tech Stack
